@@ -1,0 +1,10 @@
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/CMakeFiles/glad.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/CMakeFiles/edit_cache.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/CMakeFiles/rebuild_cache.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/CMakeFiles/edge-lighting.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/CMakeFiles/edge-lighting-c.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/CMakeFiles/edit_cache.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/CMakeFiles/rebuild_cache.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo/CMakeFiles/edge-lighting-demo.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo/CMakeFiles/edit_cache.dir
+/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo/CMakeFiles/rebuild_cache.dir

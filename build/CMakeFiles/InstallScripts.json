@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/cmake_install.cmake",
+		"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/cmake_install.cmake",
+		"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

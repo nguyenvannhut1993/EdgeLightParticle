@@ -1,0 +1,122 @@
+[
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build",
+  "command": "/usr/bin/clang -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -fPIC -o CMakeFiles/glad.dir/external/src/glad.c.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/src/glad.c",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/src/glad.c",
+  "output": "CMakeFiles/glad.dir/external/src/glad.c.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/animation/easing-function.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/animation/easing-function.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/animation/easing-function.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/animation/easing-function.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/core/edge-lighting.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/core/edge-lighting.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/core/edge-lighting.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/core/edge-lighting.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/renderer/wireframe-renderer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/wireframe-renderer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/wireframe-renderer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/renderer/wireframe-renderer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/renderer/neon-renderer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-renderer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-renderer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/renderer/neon-renderer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/renderer/neon-multi-pass-renderer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-multi-pass-renderer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-multi-pass-renderer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/renderer/neon-multi-pass-renderer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/renderer/neon-optimized-renderer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-optimized-renderer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/neon-optimized-renderer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/renderer/neon-optimized-renderer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/renderer/particle-renderer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/particle-renderer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/renderer/particle-renderer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/renderer/particle-renderer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/util/contour-tracer.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/util/contour-tracer.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/util/contour-tracer.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/util/contour-tracer.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -o CMakeFiles/edge-lighting.dir/src/util/stb-image.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/util/stb-image.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/src/util/stb-image.cpp",
+  "output": "lib/CMakeFiles/edge-lighting.dir/src/util/stb-image.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -Dedge_lighting_c_EXPORTS -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/capi -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -g -std=gnu++17 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/edge-lighting-c.dir/capi/edge-lighting-c.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/capi/edge-lighting-c.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/capi/edge-lighting-c.cpp",
+  "output": "lib/CMakeFiles/edge-lighting-c.dir/capi/edge-lighting-c.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/src/main.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/src/main.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/src/main.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/src/debug-ui.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/src/debug-ui.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/src/debug-ui.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/src/debug-ui.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_draw.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_draw.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_draw.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_tables.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_tables.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_tables.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_widgets.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_widgets.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_widgets.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_demo.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_demo.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_demo.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_demo.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_impl_glfw.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_impl_glfw.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_impl_glfw.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_impl_glfw.cpp.o"
+},
+{
+  "directory": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/demo",
+  "command": "/usr/bin/clang++ -DPLATFORM_MACOS -DRES_DIR=\\\"/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/demo/../res\\\" -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/lib/include -I/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/build/lib/generated -isystem /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include -g -std=gnu++17 -fPIE -o CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_impl_opengl3.cpp.o -c /Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_impl_opengl3.cpp",
+  "file": "/Users/nguyenvannhut/Desktop/LearningCode/Academy/EdgeLightingEffect/external/include/imgui/imgui_impl_opengl3.cpp",
+  "output": "demo/CMakeFiles/edge-lighting-demo.dir/__/external/include/imgui/imgui_impl_opengl3.cpp.o"
+}
+]
